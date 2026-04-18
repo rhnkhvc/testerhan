@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İletişim - DAA Mühendislik</title>
+    <meta name="description" content="DAA Mühendislik iletişim bilgileri. Harita ve mühendislik projeleriniz için bize ulaşın." />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <a href="index.html" class="logo">
+        <img src="./daa.png" alt="DAA Mühendislik Logo" style="height: 36px; border-radius: 4px;" onerror="this.style.display='none'"> 
+        DAA <span>Mühendislik</span>
+      </a>
+      <div class="menu-toggle">☰</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="about.html">Kurumsal</a></li>
+          <li><a href="services.html">Hizmetler</a></li>
+          <li><a href="contact.html" class="active">İletişim</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header" style="background-color: var(--secondary-color); color: var(--primary-color);">
+      <h1>Bize Ulaşın</h1>
+      <p style="color: var(--primary-color); font-weight: 500;">Projeleriniz için en uygun çözümleri konuşalım.</p>
+    </div>
+
+    <!-- Contact Content -->
+    <section class="section-padding" style="background-color: var(--bg-color);">
+      <div class="reveal" style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 4rem;">
+        
+        <!-- Contact Info -->
+        <div>
+          <h2 style="color: var(--secondary-color); font-size: 2.2rem; margin-bottom: 2rem;">İletişim Bilgileri</h2>
+          <p style="margin-bottom: 2rem; color: var(--text-light); line-height: 1.8;">Mühendislik ihtiyaçlarınız, teklif talepleriniz veya hizmetlerimiz hakkında daha fazla bilgi almak için aşağıdaki iletişim kanallarından mesai saatleri içinde bize ulaşabilirsiniz.</p>
+          
+          <div style="display: flex; align-items:flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+            <div style="font-size: 1.5rem; color: var(--secondary-color);">📍</div>
+            <div>
+              <h4 style="color: var(--white); margin-bottom: 0.3rem;">Adres</h4>
+              <p style="color: var(--text-light);">Mahfesığmaz Mahallesi. 79157 Sokak. No:2<br>Özfer APT. İç Kapı No:4 Çukurova / Adana</p>
+            </div>
+          </div>
+          
+          <div style="display: flex; align-items:flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+            <div style="font-size: 1.5rem; color: var(--secondary-color);">📞</div>
+            <div>
+              <h4 style="color: var(--white); margin-bottom: 0.3rem;">Telefon</h4>
+              <p style="color: var(--text-light);"><a href="tel:+905317995542" style="color: inherit; text-decoration: none;">+90 531 799 55 42</a></p>
+            </div>
+          </div>
+          
+          <div style="display: flex; align-items:flex-start; gap: 1rem; margin-bottom: 1.5rem;">
+            <div style="font-size: 1.5rem; color: var(--secondary-color);">📧</div>
+            <div>
+              <h4 style="color: var(--white); margin-bottom: 0.3rem;">E-Posta</h4>
+              <p style="color: var(--text-light);"><a href="mailto:info@daaeng.com" style="color: inherit; text-decoration: none;">info@daaeng.com</a></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form (UI Only) -->
+        <div class="card">
+          <h3 style="color: var(--secondary-color); margin-bottom: 1.5rem; font-size: 1.5rem;">Mesaj Gönderin</h3>
+          <form onsubmit="event.preventDefault(); alert('Mesajınız başarıyla iletildi!');">
+            <div style="margin-bottom: 1.2rem;">
+              <label style="display:block; margin-bottom:0.5rem; color: var(--text-light); font-weight:500;">Adınız Soyadınız</label>
+              <input type="text" required style="width:100%; padding: 0.8rem; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: var(--white); border-radius: 8px; font-family: inherit; font-size: 1rem; outline: none;" placeholder="Adınız Soyadınız" onfocus="this.style.borderColor='var(--secondary-color)'" onblur="this.style.borderColor='rgba(255,255,255,0.2)'">
+            </div>
+            <div style="margin-bottom: 1.2rem;">
+              <label style="display:block; margin-bottom:0.5rem; color: var(--text-light); font-weight:500;">E-Posta Adresiniz</label>
+              <input type="email" required style="width:100%; padding: 0.8rem; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: var(--white); border-radius: 8px; font-family: inherit; font-size: 1rem; outline: none;" placeholder="ornek@email.com" onfocus="this.style.borderColor='var(--secondary-color)'" onblur="this.style.borderColor='rgba(255,255,255,0.2)'">
+            </div>
+            <div style="margin-bottom: 1.5rem;">
+              <label style="display:block; margin-bottom:0.5rem; color: var(--text-light); font-weight:500;">Mesajınız</label>
+              <textarea required rows="5" style="width:100%; padding: 0.8rem; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); color: var(--white); border-radius: 8px; font-family: inherit; font-size: 1rem; outline: none; resize: vertical;" placeholder="Projenizden bahsedin..." onfocus="this.style.borderColor='var(--secondary-color)'" onblur="this.style.borderColor='rgba(255,255,255,0.2)'"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Gönder</button>
+          </form>
+        </div>
+        
+      </div>
+    </section>
+
+    <!-- Map Embedded Placeholder -->
+    <div style="height: 400px; width: 100%; background-color: #e2e8f0; display:flex; align-items:center; justify-content:center;">
+      <p style="color: #64748b; font-size: 1.2rem; font-weight:500;">Google Maps Entegrasyon Alanı</p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>DAA Mühendislik</h4>
+          <p>Geleceğin projeleri için hassas, güvenilir ve modern mühendislik çözümleri sunuyoruz.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Hızlı Bağlantılar</h4>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="about.html">Kurumsal</a></li>
+            <li><a href="services.html">Hizmetler</a></li>
+            <li><a href="contact.html">İletişim</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <ul style="color: var(--text-light);">
+            <li style="margin-bottom: 1rem;"><span style="color: var(--secondary-color);">📍</span> Mahfesığmaz Mah. 79157 Sok. No:2 Özfer Apt. İç Kapı:4 Çukurova / Adana</li>
+            <li style="margin-bottom: 1rem;"><span style="color: var(--secondary-color);">📧</span> <a href="mailto:info@daaeng.com" style="color: inherit; text-decoration: none;">info@daaeng.com</a></li>
+            <li style="margin-bottom: 1rem;"><span style="color: var(--secondary-color);">📞</span> <a href="tel:+905317995542" style="color: inherit; text-decoration: none;">+90 531 799 55 42</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 DAA Mühendislik Bilişim LTD ŞTİ. Tüm hakları saklıdır.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
